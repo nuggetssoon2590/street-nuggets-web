@@ -1,2 +1,1 @@
-# street-nuggets-web
-Street Nuggets: Datenschutz, Impressum, Kontakt
+Webseite zum Android-Spiel Street Nuggets: Startseite, Datenschutz, Eintrag löschen, Impressum.
